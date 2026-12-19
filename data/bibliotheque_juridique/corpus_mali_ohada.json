@@ -1,0 +1,74 @@
+[
+  {
+    "id": "ohada-traite-art10",
+    "title": "Traité OHADA — Applicabilité directe et supranationalité des Actes uniformes",
+    "jurisdiction": "OHADA / Mali",
+    "category": "Droit institutionnel OHADA",
+    "reference": "Traité relatif à l'harmonisation du droit des affaires en Afrique, Article 10",
+    "content": "Les Actes uniformes sont directement applicables et obligatoires dans les États parties (dont la République du Mali), nonobstant toute disposition contraire de droit interne, antérieure ou postérieure. En cas de conflit entre une loi nationale et un Acte uniforme OHADA, l'Acte uniforme prime."
+  },
+  {
+    "id": "ohada-aupsrve-injonction",
+    "title": "AUPSRVE — Conditions de l'injonction de payer et opposition",
+    "jurisdiction": "OHADA",
+    "category": "Voies d'exécution et recouvrement",
+    "reference": "Acte uniforme portant organisation des procédures simplifiées de recouvrement et des voies d'exécution (AUPSRVE), Articles 1 à 18",
+    "content": "Le recouvrement d'une créance certaine, liquide et exigible peut être demandé suivant la procédure d'injonction de payer lorsque la créance a une cause contractuelle ou résulte d'un engagement tiré d'un chèque, d'une lettre de change ou d'un billet à ordre. La requête doit être accompagnée des pièces justificatives en original ou copie certifiée conforme. Le débiteur dispose d'un délai de quinze (15) jours à compter de la signification de la décision portant injonction de payer pour former opposition devant la juridiction compétente."
+  },
+  {
+    "id": "ohada-audcg-bail",
+    "title": "AUDCG — Bail à usage professionnel, congé et renouvellement",
+    "jurisdiction": "OHADA",
+    "category": "Droit commercial général",
+    "reference": "Acte uniforme portant sur le droit commercial général (AUDCG), Articles 101 à 134",
+    "content": "Le bail à usage professionnel s'applique aux baux portant sur des locaux utilisés pour une activité commerciale, industrielle, artisanale ou toute autre activité professionnelle. Le preneur qui justifie avoir exploité l'activité pendant une durée minimale de deux ans bénéficie d'un droit au renouvellement du bail. À défaut d'accord, le bailleur qui refuse le renouvellement doit, sauf motif grave et légitime ou reprise pour habiter/reconstruire, verser une indemnité d'éviction. La demande de renouvellement ou le congé obéit à des formes et délais stricts par acte extrajudiciaire (six mois avant l'expiration pour un bail à durée indéterminée)."
+  },
+  {
+    "id": "ohada-audcg-prescription",
+    "title": "AUDCG — Prescription quinquennale en matière commerciale",
+    "jurisdiction": "OHADA",
+    "category": "Droit commercial général",
+    "reference": "Acte uniforme portant sur le droit commercial général (AUDCG), Article 16",
+    "content": "Les obligations nées à l'occasion de leur commerce entre commerçants, ou entre commerçants et non-commerçants, se prescrivent par cinq (5) ans si elles ne sont pas soumises à des prescriptions plus courtes. Le délai court à compter du jour où le titulaire d'un droit a connu ou aurait dû connaître les faits lui permettant de l'exercer."
+  },
+  {
+    "id": "ohada-auscgie-societes",
+    "title": "AUSCGIE — Convocation des assemblées et responsabilité des dirigeants",
+    "jurisdiction": "OHADA",
+    "category": "Droit des sociétés commerciales",
+    "reference": "Acte uniforme relatif au droit des sociétés commerciales et du GIE (AUSCGIE)",
+    "content": "Les dirigeants sociaux (gérants de SARL, administrateurs ou directeurs généraux de SA/SAS) sont responsables individuellement ou solidairement envers la société et envers les tiers des infractions aux dispositions législatives ou réglementaires, des violations des statuts et des fautes commises dans leur gestion. Toute délibération d'assemblée générale prise en violation des règles impératives de convocation ou de quorum encourt la nullité selon les conditions prévues par l'AUSCGIE."
+  },
+  {
+    "id": "ohada-arbitrage-aua",
+    "title": "Arbitrage OHADA — Convention d'arbitrage et recours en annulation",
+    "jurisdiction": "OHADA / CCJA",
+    "category": "Arbitrage et modes alternatifs",
+    "reference": "Acte uniforme relatif au droit de l'arbitrage (AUA)",
+    "content": "La convention d'arbitrage est indépendante du contrat principal. Lorsqu'un litige porté devant une juridiction étatique fait l'objet d'une convention d'arbitrage, la juridiction étatique doit se déclarer incompétente si l'une des parties le demande, sauf nullité ou inapplicabilité manifeste de la clause. La sentence arbitrale n'est pas susceptible d'appel mais peut faire l'objet d'un recours en annulation pour des motifs limitativement énumérés (absence de convention, violation du principe du contradictoire, contrariété à l'ordre public international)."
+  },
+  {
+    "id": "mali-travail-licenciement",
+    "title": "Code du Travail du Mali — Rupture du contrat et licenciement",
+    "jurisdiction": "Mali",
+    "category": "Droit du travail",
+    "reference": "Code du Travail de la République du Mali (Loi n° 92-020 et textes modificatifs)",
+    "content": "Tout licenciement d'un travailleur titulaire d'un contrat à durée indéterminée doit être justifié par un motif légitime (motif personnel, faute ou motif économique). La procédure exige une notification écrite précisant les motifs et le respect des droits de la défense du salarié devant l'employeur. En l'absence de faute lourde privative des indemnités, le salarié licencié a droit au préavis (ou à l'indemnité compensatrice de préavis) et, s'il remplit la condition d'ancienneté légale, à l'indemnité de licenciement. Tout licenciement abusif ouvre droit à des dommages-intérêts appréciés par le Tribunal du Travail."
+  },
+  {
+    "id": "mali-cpccs-preuve",
+    "title": "Procédure civile au Mali — Charge de la preuve et principe du contradictoire",
+    "jurisdiction": "Mali",
+    "category": "Procédure civile et commerciale",
+    "reference": "Code de Procédure Civile, Commerciale et Sociale du Mali (CPCCS)",
+    "content": "Il incombe à chaque partie de prouver conformément à la loi les faits nécessaires au succès de sa prétention. Les juges doivent en toutes circonstances faire observer et observer eux-mêmes le principe du contradictoire : aucune pièce ni aucun moyen ne peut fonder une décision sans que les parties aient été mises en mesure d'en débattre contradictoirement. Les actes de procédure et recours doivent respecter les délais légaux sous peine d'irrecevabilité."
+  },
+  {
+    "id": "mali-penal-garanties",
+    "title": "Droit pénal et procédure pénale au Mali — Légalité et droits de la défense",
+    "jurisdiction": "Mali",
+    "category": "Droit pénal et procédure pénale",
+    "reference": "Code Pénal et Code de Procédure Pénale de la République du Mali",
+    "content": "Nul ne peut être poursuivi, arrêté ou condamné pour une infraction qui n'était pas légalement prévue au moment des faits (principe de la légalité des délits et des peines). Toute personne suspectée ou poursuivie est présumée innocente tant que sa culpabilité n'a pas été légalement établie. Le respect des droits de la défense, l'assistance d'un conseil et la régularité des procès-verbaux d'enquête conditionnent la validité de la poursuite."
+  }
+]

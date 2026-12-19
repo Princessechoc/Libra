@@ -1,0 +1,30 @@
+# ============================================================================
+# DÉPENDANCES PYTHON DU BACKEND LIBRA
+# ----------------------------------------------------------------------------
+# Chaque bibliothèque joue un rôle précis dans l'architecture :
+# - FastAPI & Uvicorn : serveur Web et API REST asynchrone
+# - SQLAlchemy : ORM pour PostgreSQL / SQLite
+# - PyJWT & bcrypt : sécurité (jetons d'authentification et hachage des mots de passe)
+# - PyMuPDF, python-docx, RapidOCR : lecture PDF, Word et OCR d'images scannées
+# - NumPy, FAISS, PyTorch, Transformers, Sentence-Transformers : cœur IA & RAG
+# ============================================================================
+
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic
+pydantic-settings
+PyJWT
+bcrypt
+python-multipart
+pymupdf
+python-docx
+rapidocr-onnxruntime
+pillow
+numpy
+faiss-cpu
+torch
+transformers
+sentence-transformers
+httpx
+pytest

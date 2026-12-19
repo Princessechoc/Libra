@@ -1,0 +1,584 @@
+/* ============================================================================
+ * FEUILLE DE STYLE PRINCIPALE DE LIBRA
+ * ----------------------------------------------------------------------------
+ * Ce fichier définit l'identité visuelle officielle de LIBRA :
+ * une palette douce, féminine, juridique et professionnelle, inspirée
+ * de la sobriété de ChatGPT.
+ * ============================================================================ */
+
+:root {
+  /* Palette officielle imposée par le cahier des charges */
+  --libra-rose-poudre: #E8BFC8;
+  --libra-rose-pale: #F9EDF0;
+  --libra-rose-nude: #D9A6B2;
+  --libra-vieux-rose: #B9788A;
+  --libra-champagne: #E8D6B5;
+  --libra-blanc-ivoire: #FFFCFA;
+  --libra-prune-fonce: #49313D;
+
+  /* Nuances dérivées pour les bordures légères, ombres et états de survol */
+  --libra-prune-doux: #6D4C5D;
+  --libra-bordure: rgba(73, 49, 61, 0.12);
+  --libra-ombre: 0 8px 24px rgba(73, 49, 61, 0.08);
+  --libra-risque-eleve-bg: #FDE8EC;
+  --libra-risque-eleve-txt: #9B2242;
+  --libra-risque-moyen-bg: #FDF5E6;
+  --libra-risque-moyen-txt: #8A5A19;
+  --libra-risque-faible-bg: #EEF7F2;
+  --libra-risque-faible-txt: #216346;
+}
+
+/* Réinitialisation simple pour garantir un calcul de dimensions prévisible */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Style global du corps de page */
+body {
+  font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background-color: var(--libra-blanc-ivoire);
+  color: var(--libra-prune-fonce);
+  line-height: 1.55;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Conteneur principal en deux colonnes : barre latérale + espace central */
+.libra-layout {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  background-color: var(--libra-blanc-ivoire);
+}
+
+/* ===========================
+   BARRE LATÉRALE (SIDEBAR)
+   =========================== */
+.libra-sidebar {
+  width: 280px;
+  min-width: 280px;
+  background-color: var(--libra-rose-pale);
+  border-right: 1px solid var(--libra-bordure);
+  display: flex;
+  flex-direction: column;
+  padding: 16px 14px;
+  gap: 14px;
+  overflow-y: auto;
+}
+
+.libra-brand-mini {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 8px;
+}
+
+.libra-brand-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--libra-prune-fonce);
+}
+
+.libra-brand-sub {
+  font-size: 0.72rem;
+  color: var(--libra-vieux-rose);
+  display: block;
+}
+
+.libra-new-chat-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 11px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--libra-rose-nude);
+  background-color: var(--libra-blanc-ivoire);
+  color: var(--libra-prune-fonce);
+  font-weight: 600;
+  font-size: 0.92rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.libra-new-chat-btn:hover {
+  background-color: var(--libra-rose-poudre);
+  border-color: var(--libra-vieux-rose);
+}
+
+.libra-nav-section-title {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--libra-vieux-rose);
+  font-weight: 700;
+  padding: 4px 8px;
+}
+
+.libra-nav-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.libra-nav-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 11px;
+  border-radius: 10px;
+  border: none;
+  background: transparent;
+  color: var(--libra-prune-fonce);
+  font-size: 0.88rem;
+  font-weight: 500;
+  cursor: pointer;
+  text-align: left;
+  transition: background-color 0.15s ease;
+}
+
+.libra-nav-item:hover {
+  background-color: rgba(232, 191, 200, 0.45);
+}
+
+.libra-nav-item.active {
+  background-color: var(--libra-rose-poudre);
+  font-weight: 600;
+}
+
+.libra-history-list {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding-right: 2px;
+}
+
+.libra-history-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 8px 10px;
+  border-radius: 9px;
+  border: none;
+  background: transparent;
+  color: var(--libra-prune-fonce);
+  font-size: 0.84rem;
+  cursor: pointer;
+  text-align: left;
+  width: 100%;
+}
+
+.libra-history-item:hover {
+  background-color: rgba(217, 166, 178, 0.25);
+}
+
+.libra-history-item.active {
+  background-color: var(--libra-blanc-ivoire);
+  border: 1px solid var(--libra-rose-nude);
+  font-weight: 600;
+}
+
+.libra-history-title {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  flex: 1;
+}
+
+.libra-user-footer {
+  border-top: 1px solid var(--libra-bordure);
+  padding-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.libra-user-badge {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: var(--libra-blanc-ivoire);
+  border: 1px solid var(--libra-bordure);
+  border-radius: 10px;
+  padding: 8px 10px;
+  font-size: 0.82rem;
+}
+
+/* ===========================
+   ESPACE CENTRAL
+   =========================== */
+.libra-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background-color: var(--libra-blanc-ivoire);
+  position: relative;
+  overflow: hidden;
+}
+
+.libra-topbar {
+  height: 58px;
+  min-height: 58px;
+  border-bottom: 1px solid var(--libra-bordure);
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: var(--libra-blanc-ivoire);
+}
+
+.libra-dossier-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: var(--libra-champagne);
+  color: var(--libra-prune-fonce);
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.libra-disclaimer-banner {
+  background-color: var(--libra-rose-pale);
+  border-bottom: 1px solid var(--libra-bordure);
+  color: var(--libra-prune-doux);
+  font-size: 0.78rem;
+  padding: 6px 24px;
+  text-align: center;
+}
+
+/* Zone défilante contenant l'accueil ou les messages */
+.libra-chat-scroll {
+  flex: 1;
+  overflow-y: auto;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.libra-chat-container {
+  width: 100%;
+  max-width: 880px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Écran d'accueil quand aucune conversation n'a commencé */
+.libra-welcome {
+  margin-top: 36px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.libra-welcome h1 {
+  font-size: 2rem;
+  color: var(--libra-prune-fonce);
+  letter-spacing: 0.04em;
+}
+
+.libra-welcome p {
+  max-width: 620px;
+  color: var(--libra-prune-doux);
+  font-size: 0.96rem;
+}
+
+.libra-suggestions-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 12px;
+  width: 100%;
+  margin-top: 16px;
+}
+
+.libra-suggestion-card {
+  background-color: var(--libra-rose-pale);
+  border: 1px solid var(--libra-rose-poudre);
+  border-radius: 14px;
+  padding: 14px 16px;
+  text-align: left;
+  cursor: pointer;
+  color: var(--libra-prune-fonce);
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+
+.libra-suggestion-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--libra-vieux-rose);
+  background-color: #F6E3E8;
+}
+
+.libra-suggestion-tag {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--libra-vieux-rose);
+  text-transform: uppercase;
+  margin-bottom: 6px;
+  display: block;
+}
+
+/* Bulles de messages */
+.libra-message {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+.libra-message.user {
+  align-items: flex-end;
+}
+
+.libra-message.assistant {
+  align-items: flex-start;
+}
+
+.libra-bubble {
+  padding: 14px 18px;
+  border-radius: 16px;
+  max-width: 92%;
+  font-size: 0.95rem;
+  box-shadow: 0 2px 8px rgba(73, 49, 61, 0.04);
+}
+
+.libra-message.user .libra-bubble {
+  background-color: var(--libra-rose-poudre);
+  color: var(--libra-prune-fonce);
+  border-bottom-right-radius: 4px;
+}
+
+.libra-message.assistant .libra-bubble {
+  background-color: #FFFFFF;
+  border: 1px solid var(--libra-bordure);
+  color: var(--libra-prune-fonce);
+  border-bottom-left-radius: 4px;
+  width: 100%;
+}
+
+/* Sections structurées d'une réponse juridique */
+.libra-structured-block {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px dashed var(--libra-rose-nude);
+}
+
+.libra-structured-block h4 {
+  font-size: 0.9rem;
+  color: var(--libra-vieux-rose);
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.libra-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+  margin-top: 6px;
+  background-color: var(--libra-blanc-ivoire);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.libra-table th {
+  background-color: var(--libra-rose-pale);
+  color: var(--libra-prune-fonce);
+  text-align: left;
+  padding: 9px 10px;
+  font-weight: 600;
+  border-bottom: 1px solid var(--libra-bordure);
+}
+
+.libra-table td {
+  padding: 9px 10px;
+  border-bottom: 1px solid var(--libra-bordure);
+  vertical-align: top;
+}
+
+.libra-badge {
+  display: inline-block;
+  padding: 3px 9px;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 700;
+}
+
+.libra-badge.eleve {
+  background-color: var(--libra-risque-eleve-bg);
+  color: var(--libra-risque-eleve-txt);
+}
+
+.libra-badge.moyen {
+  background-color: var(--libra-risque-moyen-bg);
+  color: var(--libra-risque-moyen-txt);
+}
+
+.libra-badge.faible {
+  background-color: var(--libra-risque-faible-bg);
+  color: var(--libra-risque-faible-txt);
+}
+
+.libra-source-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: var(--libra-champagne);
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-size: 0.78rem;
+  margin: 4px 6px 0 0;
+}
+
+/* Zone de saisie en bas */
+.libra-composer-wrapper {
+  padding: 14px 24px 20px;
+  background-color: var(--libra-blanc-ivoire);
+  border-top: 1px solid var(--libra-bordure);
+  display: flex;
+  justify-content: center;
+}
+
+.libra-composer {
+  width: 100%;
+  max-width: 880px;
+  background-color: #FFFFFF;
+  border: 1.5px solid var(--libra-rose-nude);
+  border-radius: 18px;
+  padding: 10px 14px;
+  box-shadow: var(--libra-ombre);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.libra-composer-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.libra-composer textarea {
+  width: 100%;
+  border: none;
+  outline: none;
+  resize: none;
+  font-family: inherit;
+  font-size: 0.95rem;
+  color: var(--libra-prune-fonce);
+  background: transparent;
+  min-height: 44px;
+  max-height: 150px;
+}
+
+.libra-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--libra-bordure);
+  background-color: var(--libra-rose-pale);
+  color: var(--libra-prune-fonce);
+  font-size: 0.82rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.libra-icon-btn:hover {
+  background-color: var(--libra-rose-poudre);
+}
+
+.libra-send-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border-radius: 10px;
+  border: none;
+  background-color: var(--libra-prune-fonce);
+  color: var(--libra-blanc-ivoire);
+  font-size: 0.86rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.libra-send-btn:hover {
+  background-color: var(--libra-vieux-rose);
+}
+
+.libra-send-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Panneaux secondaires (Dossiers, Documents, Analyses, Bibliothèque, Labo IA) */
+.libra-panel {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.libra-card {
+  background-color: #FFFFFF;
+  border: 1px solid var(--libra-bordure);
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: 0 2px 10px rgba(73, 49, 61, 0.04);
+}
+
+.libra-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 14px;
+}
+
+.libra-input, .libra-select {
+  padding: 9px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--libra-rose-nude);
+  background-color: var(--libra-blanc-ivoire);
+  color: var(--libra-prune-fonce);
+  font-size: 0.9rem;
+  font-family: inherit;
+}
+
+.libra-auth-overlay {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, var(--libra-rose-pale), var(--libra-blanc-ivoire), var(--libra-champagne));
+  padding: 20px;
+}
+
+.libra-auth-card {
+  width: 100%;
+  max-width: 430px;
+  background-color: var(--libra-blanc-ivoire);
+  border: 1px solid var(--libra-rose-nude);
+  border-radius: 20px;
+  padding: 28px;
+  box-shadow: var(--libra-ombre);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}

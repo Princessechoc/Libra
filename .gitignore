@@ -1,0 +1,37 @@
+﻿# Environnements virtuels & caches Python
+backend/venv/
+backend/.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Données locales, base SQLite & index/modèles lourds
+data/*.db
+data/*.db-journal
+data/*.sqlite*
+backend/data/*.db
+*.faiss
+*.bin
+*.pt
+*.pth
+*.onnx
+
+# Scripts de diagnostic locaux
+backend/diagnostic.py
+
+# Frontend (Node / Vite)
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.vite/
+
+# Secrets & fichiers locaux
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db
